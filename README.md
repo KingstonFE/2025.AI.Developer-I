@@ -24,3 +24,4 @@
 # 參考資訊
 - Foundry Local : https://github.com/microsoft/Foundry-Local
 - 請依照`背景`，發揮創意、設計解決方案
+- 若時間不夠，請優先進行三種模型Accuracy比較
